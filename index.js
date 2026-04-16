@@ -17,7 +17,7 @@ function oaDateToTicks(oaDate) {
       ticks -= frac * 2
     }
   }
-  return ticks
+  return Math.round(ticks)
 }
 
 /**
